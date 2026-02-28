@@ -10,11 +10,12 @@ README ~heartwood/readme/heartwood-readme-%LANGUAGE%.txt~ ~heartwood/readme/hear
 ALWAYS
 
 	/* Converts tra files to UTF-8 */
-	ACTION_DEFINE_ARRAY hotw_reload BEGIN setup END
-	ACTION_DEFINE_ARRAY hotw_noconvert BEGIN install END
+	ACTION_DEFINE_ARRAY hotw_reload BEGIN END
+	ACTION_DEFINE_ARRAY hotw_noconvert BEGIN setup END
 	LAF HANDLE_CHARSETS
 		INT_VAR
 			infer_charsets = 1
+			from_utf8 = 1
 		STR_VAR
 			tra_path = EVAL ~%MOD_FOLDER%/tra~
 			noconvert_array = hotw_noconvert
@@ -52,7 +53,7 @@ LANGUAGE ~Francais (traduction : Deratiseur)~
 
 LANGUAGE ~Simplified Chinese~
 		 ~schinese~
-         ~heartwood/tra/schinese/install.tra~
+         ~heartwood/tra/schinese/setup.tra~
 
 
 /* ================================== *

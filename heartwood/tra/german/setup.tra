@@ -6,18 +6,18 @@
 
 @3    = ~Zweig~
 @4    = ~Herz des Waldes~
-@5    = ~Dieses kleine Stückchen gewöhnlichen Eichenholzes gibt Euch das seltsame Gefühl, dass es mehr als ein bloßer Zweig ist.~
-@6    = ~Dieser magische Zweig ist dafür bekannt, dass er einst Teil des Weltbaumes bei einem weit entfernten Elfenstammes war. Obwohl viele Jahrhunderte vergangen sind, beinhaltet der Zweig noch immer große Macht. Es wird behauptet, dass, wenn er in den richtigen Händen liegt, sein Besitzer die Kräfte der Natur auf seine Feinde entfesseln kann.
+@5    = ~Dieses kleine StÃ¼ckchen gewÃ¶hnlichen Eichenholzes gibt Euch das seltsame GefÃ¼hl, dass es mehr als ein bloÃŸer Zweig ist.~
+@6    = ~Dieser magische Zweig ist dafÃ¼r bekannt, dass er einst Teil des Weltbaumes bei einem weit entfernten Elfenstammes war. Obwohl viele Jahrhunderte vergangen sind, beinhaltet der Zweig noch immer groÃŸe Macht. Es wird behauptet, dass, wenn er in den richtigen HÃ¤nden liegt, sein Besitzer die KrÃ¤fte der Natur auf seine Feinde entfesseln kann.
 
 EIGENSCHAFTEN:
 
-Beschwört maximal 13 TW Kreaturen/Monster des Waldes für 3 Phasen (1x täglich)
+BeschwÃ¶rt maximal 13 TW Kreaturen/Monster des Waldes fÃ¼r 3 Phasen (1x tÃ¤glich)
 
 Gewicht: 4
 
 Kann nur verwendet werden von:
  Druiden~
-@7    = ~Waldgeschöpfe herbeirufen~
+@7    = ~WaldgeschÃ¶pfe herbeirufen~
 
 /* -------- *
  *  Spells  *

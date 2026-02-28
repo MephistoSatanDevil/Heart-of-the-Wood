@@ -5,27 +5,27 @@
 @2    = ~Poing~
 
 @3    = ~Branche~
-@4    = ~Cœur du bois~
-@5    = ~Ce petit morceau de bois de chêne vous donne l'étrange sensation que ce n'est pas qu'une simple branche.~
-@6    = ~Cette branche magique est connue pour provenir de l'Arbre du Monde, situé une lointaine communauté d'elfes. Bien qu'une centaine d'années se soit écoulée depuis, elle possède toujours de grands pouvoirs. On dit que maniée par la bonne personne, elle peut déchaîner la puissance de la nature sur ses ennemis.
+@4    = ~CÅ“ur du bois~
+@5    = ~Ce petit morceau de bois de chÃªne vous donne l'Ã©trange sensation que ce n'est pas qu'une simple branche.~
+@6    = ~Cette branche magique est connue pour provenir de l'Arbre du Monde, situÃ© une lointaine communautÃ© d'elfes. Bien qu'une centaine d'annÃ©es se soit Ã©coulÃ©e depuis, elle possÃ¨de toujours de grands pouvoirs. On dit que maniÃ©e par la bonne personne, elle peut dÃ©chaÃ®ner la puissance de la nature sur ses ennemis.
 
-PARAMÈTRES :
+PARAMÃˆTRES :
 
-Capacité de charge :
-- Invoque jusqu'à un maximum de 13 dés de vie de créatures/monstres des bois pendant 3 tours une fois par jour.
+CapacitÃ© de charge :
+- Invoque jusqu'Ã  un maximum de 13 dÃ©s de vie de crÃ©atures/monstres des bois pendant 3 tours une fois par jour.
 
 Poids : 4
 
 Utilisable par :
  Druide~
-@7    = ~Convoquer des créatures des bois~
+@7    = ~Convoquer des crÃ©atures des bois~
 
 /* -------- *
  *  Spells  *
  * -------- */
 //@8    = ~<No Text>~
 @9    = ~Toile d'ettercap~
-@10   = ~Placer un piège à toile~
+@10   = ~Placer un piÃ¨ge Ã  toile~
 
 /* ----------- *
  *  Creatures  *
@@ -33,7 +33,7 @@ Utilisable par :
 @12   = ~Ankheg~
 @13   = ~Boasilic~ //Boalisk
 @14   = ~Ver charognard~
-@15   = ~Grand chat fée~
+@15   = ~Grand chat fÃ©e~
 @16   = ~Ettercap~
 @17   = ~Firbolg~
 @18   = ~Nymphe~
